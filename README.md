@@ -43,7 +43,7 @@ Unlike traditional Q&A reviewers that only hand you flashcards or reveal a lette
 
 ## ✨ What Makes Alamin-Worlds Different
 * **Search-Driven Syllabus Builder:** Instead of locking you into a fixed, static question bank, Alamin-Worlds lets you search any country, exam, or academic topic to generate blueprint-aligned subjects and structured study sets on demand.
-* **Built for Board, Licensure & Academic Review:** Search any country, exam, or school subject to generate subjects and syllabus topics—including but not limited to nursing and medical boards (PRC Nursing, NCLEX-RN, USMLE), engineering licensure (FE/PE, Civil, Electrical, and Mechanical Engineering), accounting and finance (CPA), Bar & legal exams, Civil Service & Foreign Service exams, language proficiency tests (IELTS, TOEFL), and college/graduate entrance exams (SAT, ACT, GRE)—plus high school and university courses.
+* **Built for Board, Licensure & Academic Review:** Search any country, exam, or school subject to generate subjects and syllabus topics—including but not limited to nursing and medical boards (NCLEX-RN, USMLE), engineering licensure (FE/PE, Civil, Electrical, and Mechanical Engineering), accounting and finance (CPA), Bar & legal exams, Civil Service & Foreign Service exams, language proficiency tests (IELTS, TOEFL), and college/graduate entrance exams (SAT, ACT, GRE)—plus high school and university courses.
 * **Interactive Visual Study Tools & Diagrams:** Skip dense walls of text and map out tough problems at a glance using interactive visual breakdowns—including Choice Elimination Trees, Roman Numeral Matrices, Priority Ladders, Clue Extractors, Delta Spotters, Step Calculators, Venn Logic, Flowcharts, and Side-by-Side Comparison Tables—plus quick fill-in-the-blank scenarios to lock in what you learned.
 * **Adaptive Difficulty Tiers:** Practice topics and question sets across three difficulty tiers (`1★ Easy`, `2★ Intermediate`, `3★ Hard`) without restrictive paywalls.
 * **Deep Breakdowns & Exhaustive Explanations:**
@@ -66,7 +66,7 @@ Unlike traditional Q&A reviewers that only hand you flashcards or reveal a lette
 * **Offline Review & Home Screen Widgets:** Star high-yield QnAs to pin on your Home Screen widget for daily active recall, review cached questions offline, and set exam-countdown reminders.
 
 ## How to Start Reviewing
-1. **Enter Your Country, Exam, or Subject:** Search any academic subject or target exam—such as PRC Nursing, Civil Service, Bar & Legal, Engineering FE/PE, NCLEX-RN, USMLE, CPA, IELTS/TOEFL, SAT/ACT/GRE, or High School & College courses—to generate subjects and syllabus topics.
+1. **Enter Your Country, Exam, or Subject:** Search any academic subject or target exam—such as Civil Service, Bar & Legal, Engineering FE/PE, NCLEX-RN, USMLE, CPA, IELTS/TOEFL, SAT/ACT/GRE, or High School & College courses—to generate subjects and syllabus topics.
 2. **Pick a Topic & Resume Anytime:** Browse numbered subject cards and jump right back in with **`Continue at Q#`** resume pills.
 3. **Practice & Unlock Coaching:** Answer multiple-choice questions to immediately reveal your visual diagrams, shortcuts, and deep breakdowns.
 
