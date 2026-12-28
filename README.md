@@ -12,6 +12,8 @@
 * **[View All Releases](../../releases)** — Changelog and release history
 
 ## Screenshots
+
+### Portrait & Mobile Views
 <p align="center">
   <img src="assets/screenshot-1.jpeg" width="260" />
   <img src="assets/screenshot-2.jpeg" width="260" />
@@ -19,6 +21,10 @@
   <img src="assets/screenshot-4.jpeg" width="260" />
   <img src="assets/screenshot-5.jpeg" width="260" />
   <img src="assets/screenshot-6.jpeg" width="260" />
+</p>
+
+### Landscape & Split-Screen Views
+<p align="center">
   <img src="assets/screenshot-7.jpeg" width="100%" />
   <img src="assets/screenshot-8.jpeg" width="100%" />
   <img src="assets/screenshot-9.jpeg" width="100%" />
