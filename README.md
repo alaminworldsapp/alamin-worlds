@@ -47,7 +47,7 @@ Unlike traditional Q&A reviewers that only hand you flashcards or reveal a lette
   * **Side-by-Side Comparison Tables & Related Laws/Formulas:** Compares options at a glance alongside related provisions, doctrines, or equations.
   * **Step-by-Step Math/Science Solutions & Memory Shortcuts:** Shows full formula substitutions, unit conversions, immediate takeaways, and fast elimination tricks.
 * **Trains You on Real Board-Exam Traps:** Practice handling `EXCEPT` / `NOT` / `LEAST` stems, double-negative exceptions, `"Pick the BEST"` prioritization (ABCs, Maslow), linked `"X BECAUSE Y"` statements, look-alike terms, and amended vs. outdated rules.
-* **Flexible `Why?` Pane Controls & Word-by-Word Audio TTS:** Minimize explanations to a compact bottom bar, dock them side-by-side on tablets and wide screens (draggable left or right), expand to full screen, or tap any sentence to listen with real-time synchronized word highlighting.
+* **Flexible `Why?` Pane Controls & Word-by-Word Audio TTS:** Minimize explanations to a compact bottom bar, dock them side-by-side on tablets, foldables, flip phones, and wide screens—toggling the `Why?` pane left or right so you can read questions and scroll explanations independently at the same time, or jump straight from one explanation to the next, expand to full screen, or tap any sentence to listen with real-time synchronized word highlighting.
 * **Home Screen Widget, Offline Access & Smart Reminders:** Star tough questions to pin them straight to your home screen widget for daily recall, get exam-countdown study reminders, and review saved topics offline anytime.
 
 ## How Alamin-Worlds Trains You for Efficiency
@@ -55,7 +55,7 @@ Unlike traditional Q&A reviewers that only hand you flashcards or reveal a lette
 * **Immediate Takeaways & Answering Shortcuts:** Lock in bite-sized summary rules for rapid recall paired with practical elimination techniques to cut down time per question.
 * **Adaptive Difficulty Tiers:** Progress efficiently across Easy (core definitions), Intermediate (applied scenarios), and Hard (tough prioritization and edge cases).
 * **Exam Deep Breakdown (`Why?`):** Go far deeper than standard reviewer answer keys with full option-by-option and Roman numeral (`I, II, III, IV`) analysis, plain-English translations, concrete Rule vs. Trap examples, step-by-step formulas, and targeted drills on common board-exam traps (`EXCEPT`/`NOT`/`LEAST`, double negatives, `"Pick the BEST"` prioritization, and look-alike terms).
-* **Flexible `Why?` Pane Controls:** Minimize explanations to a compact bottom bar, dock them side-by-side on tablets and wide screens (draggable left or right), or expand to full screen without breaking your review flow.
+* **Flexible `Why?` Pane Controls:** Minimize explanations to a compact bottom bar, dock them side-by-side on tablets, foldables, flip phones, and wide screens—toggling the `Why?` pane left or right so you can read questions and scroll explanations independently at the same time, or jump straight from one explanation to the next, or expand to full screen without breaking your review flow.
 * **Word-by-Word Audio Text-to-Speech (TTS):** Tap any line in a question, choice, or explanation to jump straight to that sentence with real-time synchronized word highlighting.
 * **Offline Review & Home Screen Widgets:** Star high-yield QnAs to pin on your Home Screen widget for daily active recall, review cached questions offline, and set exam-countdown reminders.
 
