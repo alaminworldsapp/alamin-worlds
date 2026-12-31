@@ -2,7 +2,9 @@
   <img src="assets/banner.jpg" alt="Alamin-Worlds Banner" width="100%" />
 </p>
 
-# Alamin-Worlds (v1.1.14)
+<div class="brand-title">Alamin-Worlds</div>
+
+# Alamin-Worlds (v1.1.15)
 
 **Alamin-Worlds** gives you a highly efficient way to train for exams while functioning as an exam app and reviewer—combining interactive visual diagrams, rapid answering shortcuts, and deep option-by-option breakdowns. A search-driven exam reviewer that trains you with visual diagrams, shortcuts, and deep breakdowns.
 
