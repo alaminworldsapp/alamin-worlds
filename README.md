@@ -39,7 +39,7 @@ Unlike traditional Q&A reviewers that only hand you flashcards or reveal a lette
 
 ## ✨ What Makes Alamin-Worlds Different
 * **Search-Driven Syllabus Builder:** Instead of locking you into a fixed, static question bank, Alamin-Worlds lets you search any country, exam, or academic topic to generate blueprint-aligned subjects and structured study sets on demand.
-* **Built for Board, Licensure & Academic Review:** Search any country, exam, or school subject to generate subjects and syllabus topics—including but not limited to nursing and medical boards (NCLEX-RN, USMLE), engineering licensure (FE/PE, Civil, Electrical, and Mechanical Engineering), accounting and finance (CPA), Bar & legal exams, Civil Service & Foreign Service exams, language proficiency tests (IELTS, TOEFL), and college/graduate entrance exams (SAT, ACT, GRE)—plus high school and university courses.
+* **Covers Board, Licensure & Academic Exams:** Search any country, exam, or school subject to generate subjects and syllabus topics—including but not limited to nursing and medical boards (NCLEX-RN, USMLE), engineering licensure (FE/PE, Civil, Electrical, and Mechanical Engineering), accounting and finance (CPA), Bar & legal exams, Civil Service & Foreign Service exams, language proficiency tests (IELTS, TOEFL), and college/graduate entrance exams (SAT, ACT, GRE)—plus high school and university courses.
 * **Interactive Visual Study Tools & Diagrams:** Skip dense walls of text and map out tough problems at a glance using interactive visual breakdowns—including Choice Elimination Trees, Roman Numeral Matrices, Priority Ladders, Clue Extractors, Delta Spotters, Step Calculators, Venn Logic, Flowcharts, and Side-by-Side Comparison Tables—plus quick fill-in-the-blank scenarios to lock in what you learned.
 * **Adaptive Difficulty Tiers:** Practice topics and question sets across three difficulty tiers (`1★ Easy`, `2★ Intermediate`, `3★ Hard`) without restrictive paywalls.
 * **Deep Breakdowns & Exhaustive Explanations:**
@@ -78,7 +78,7 @@ Download Alamin-Worlds today—free, deep, and built to help you train more effi
 
 ## Plans, Releases & Policies
 
-- **Plans & Pricing:** Automatic **7-Day Free Trial** (no sign-up required) • **Monthly ($5.00 USD / ₱250 PHP)** • **Pro ($10.00 USD / ₱500 PHP)** across up to 3 devices — [View Plans & Pricing](https://rev.cat)
+- **Plans & Pricing:** Automatic **7-Day Free Trial** (no sign-up required) • **Monthly ($5.00 USD)** • **Pro ($10.00 USD)** across up to 3 devices — [View Plans & Pricing](https://rev.cat)
 - **Releases & Changelog:** [All GitHub Releases](https://github.com) • [Latest APK & IPA Downloads](https://github.com)
 - **Legal & Policies:** [Terms of Service](https://github.io) • [Privacy Policy](https://github.io) • [Refund Policy](https://github.io)
 - **Customer Support:** `alamin.worldsapp@gmail.com`
