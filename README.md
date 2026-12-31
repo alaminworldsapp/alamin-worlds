@@ -9,8 +9,8 @@
 **Alamin-Worlds** gives you a highly efficient way to train for exams while functioning as an exam app and reviewer—combining interactive visual diagrams, rapid answering shortcuts, and deep option-by-option breakdowns. A search-driven exam reviewer that trains you with visual diagrams, shortcuts, and deep breakdowns.
 
 ## Downloads
-* **[Download for Android (.apk)](https://github.com/alaminworldsapp/alamin-worlds/releases/latest/download/Alamin-Worlds-v1.1.14.apk)** — Direct Android installer
-* **[Download for iOS (.ipa)](https://github.com/alaminworldsapp/alamin-worlds/releases/latest/download/Alamin-Worlds-v1.1.14.ipa)** — Unsigned IPA for AltStore or Sideloadly
+* **[Download for Android (.apk)](https://github.com/alaminworldsapp/alamin-worlds/releases/latest/download/Alamin-Worlds-v1.1.15.apk)** — Direct Android installer
+* **[Download for iOS (.ipa)](https://github.com/alaminworldsapp/alamin-worlds/releases/latest/download/Alamin-Worlds-v1.1.15.ipa)** — Unsigned IPA for AltStore or Sideloadly
 * **[View All Releases](../../releases)** — Changelog and release history
 
 ## Screenshots
