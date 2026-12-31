@@ -71,3 +71,12 @@ Download Alamin-Worlds today—free, deep, and built to help you train more effi
 
 ---
 *Notice & Disclaimer: All stories, case scenarios, and characters are fictional and provided strictly for educational and exam-review purposes only.*
+
+---
+
+## Plans, Releases & Policies
+
+- **Plans & Pricing:** Automatic **7-Day Free Trial** (no sign-up required) • **Monthly ($5.00 USD / ₱250 PHP)** • **Pro ($10.00 USD / ₱500 PHP)** across up to 3 devices — [View Plans & Pricing](https://rev.cat)
+- **Releases & Changelog:** [All GitHub Releases](https://github.com) • [Latest APK & IPA Downloads](https://github.com)
+- **Legal & Policies:** [Terms of Service](https://github.io) • [Privacy Policy](https://github.io) • [Refund Policy](https://github.io)
+- **Customer Support:** `alamin.worldsapp@gmail.com`
