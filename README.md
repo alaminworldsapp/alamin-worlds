@@ -14,17 +14,17 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshot-1.jpeg" width="100%" />
-  <img src="assets/screenshot-2.jpeg" width="100%" />
-  <img src="assets/screenshot-3.jpeg" width="100%" />
-  <img src="assets/screenshot-4.jpeg" width="100%" />
-  <img src="assets/screenshot-5.jpeg" width="100%" />
-  <img src="assets/screenshot-6.jpeg" width="100%" />
-  <img src="assets/screenshot-7.jpeg" width="100%" />
-  <img src="assets/screenshot-8.jpeg" width="100%" />
-  <img src="assets/screenshot-9.jpeg" width="100%" />
-  <img src="assets/screenshot-10.jpeg" width="100%" />
-  <img src="assets/screenshot-11.jpeg" width="320" />
+  <img src="assets/screenshot-1.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-2.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-3.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-4.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-5.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-6.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-7.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-8.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-9.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-10.jpeg?v=1.1.15" width="100%" />
+  <img src="assets/screenshot-11.jpeg?v=1.1.15" width="320" />
 </p>
 
 ## Why Alamin-Worlds?
