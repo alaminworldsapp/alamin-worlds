@@ -77,7 +77,7 @@ Download Alamin-Worlds today—free, deep, and built to help you train more effi
 ## Plans, Releases & Policies
 
 - **Plans & Pricing:** Automatic **7-Day Free Trial** (no sign-up required) • **Monthly ($5.00 USD)** • **Pro ($10.00 USD)** across up to 3 devices — [View Plans & Pricing](https://pay.rev.cat/pzvntfsihcehtymx)
-- **Releases & Changelog:** [All GitHub Releases](https://https://github.com/releases/releases) • [Latest APK & IPA Downloads](https://https://github.com/releases/releases)
+- **Releases & Changelog:** [All GitHub Releases](https://github.com/alaminworldsapp/alamin-worlds/releases) • [Latest APK & IPA Downloads](https://github.com/alaminworldsapp/alamin-worlds/releases)
 - **Legal & Policies:** [Terms of Service](https://alaminworldsapp.github.io/alamin-worlds/TERMS.html) • [Privacy Policy](https://alaminworldsapp.github.io/alamin-worlds/PRIVACY.html) • [Refund Policy](https://alaminworldsapp.github.io/alamin-worlds/REFUND.html)
 - **Customer Support:** `alamin.worldsapp@gmail.com`
-- **Community & Updates:** [YouTube (@AlaminWorldsApp)](https://https://youtube.com@AlaminWorldsApp) • [Facebook](https://https://facebook.com) • [X (@alaminworlds)](https://https://x.com)
+- **Community & Updates:** [YouTube (@AlaminWorldsApp)](https://www.youtube.com/@AlaminWorldsApp) • [Facebook](https://www.facebook.com/alaminworldsapp/) • [X (@alaminworlds)](https://x.com/alaminworlds)
