@@ -13,12 +13,6 @@
 
 ## Screenshots
 
-### Portrait & Mobile Views
-<p align="center">
-  <img src="assets/screenshot-11.jpeg" width="260" />
-</p>
-
-### Landscape & Split-Screen Views
 <p align="center">
   <img src="assets/screenshot-1.jpeg" width="100%" />
   <img src="assets/screenshot-2.jpeg" width="100%" />
@@ -30,6 +24,7 @@
   <img src="assets/screenshot-8.jpeg" width="100%" />
   <img src="assets/screenshot-9.jpeg" width="100%" />
   <img src="assets/screenshot-10.jpeg" width="100%" />
+  <img src="assets/screenshot-11.jpeg" width="320" />
 </p>
 
 ## Why Alamin-Worlds?
