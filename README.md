@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Alamin-Worlds Banner" width="100%" />
+  <img src="assets/banner.jpg?v=1.1.15" alt="Alamin-Worlds Banner" width="100%" />
 </p>
 
 # Alamin-Worlds (v1.1.15)
