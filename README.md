@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg?v=1.1.15" alt="Alamin-Worlds Banner" width="100%" />
+  <img src="assets/banner.jpg?v=1.1.15b" alt="Alamin-Worlds Banner" width="100%" />
 </p>
 
 # Alamin-Worlds (v1.1.15)
@@ -14,17 +14,17 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshot-1.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-2.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-3.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-4.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-5.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-6.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-7.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-8.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-9.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-10.jpeg?v=1.1.15" width="100%" />
-  <img src="assets/screenshot-11.jpeg?v=1.1.15" width="320" />
+  <img src="assets/screenshot-1.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-2.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-3.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-4.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-5.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-6.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-7.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-8.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-9.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-10.jpeg?v=1.1.15b" width="100%" />
+  <img src="assets/screenshot-11.jpeg?v=1.1.15b" width="320" />
 </p>
 
 ## Why Alamin-Worlds?
